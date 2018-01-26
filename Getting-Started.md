@@ -13,6 +13,24 @@ A state Class that is essentially a group of Display Objects that gives you publ
 
 ### InfoDebug 
 a simple text field that is created to show debug content such as frame rate, memory, version, scaling, and if mobile. It is not created `#if release` but if you don't want it during debug you can use `App.infoBool = false;` before create a `new App();`
-
+## Text
+pre built openfl TextField that behaves like a static TextField, uses `App.textFormat` path to get a font name internally  
+## Button
+a Custom Button class that is very fast to create memory safe button functions.
+Example:
+```
+var button = App.createButton(0,0,"assets/to/image/or/svg");
+ button.mouseDown = function(_)
+{
+  trace("pressed");
+}
+ button.mouseUp = function(_)
+{
+  trace("not pressed");
+}
+ button.createEvents();
+```
+### InputText
+Custom TextField that can have a placeholder, mobile html5 support for suggested words and pulled up textfield to visible area where soft keyboard is not and turn off Resizing when it's focused.
 
  
