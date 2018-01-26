@@ -1,0 +1,8 @@
+**App the Library is comprised of the Following main Cores (import core.__ ).**
+
+* App.hx : Works Similar to openfl.Lib or FlxG where all of the main functionality is comprised from here including easily creating Components, links to all other cores, and main code such as event resizing.
+* State.hx : A state Class that is essentially a group of Display Objects that gives you public functions to override such as update, mouseDown, mouseUp, keyUp, keyDown, resize. and easy workflow to remove old States with `App.state.remove();` and add new states after with `App.state = new State();` Keep in mind this does not protect against multiple States being created without remove make sure you clean with Remove which is null safe.
+* InfoDebug.hx a simple text field that is created to show debug content such as frame rate, memory, version, scaling, and if mobile. It is not created `#if release` but if you don't want it during debug you can use `App.infoBool = false;` before create a `new App();`
+
+
+ 
