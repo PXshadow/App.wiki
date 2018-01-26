@@ -48,7 +48,7 @@ therefore if you did somthing like localhost:2000/?init it would take you to ini
 ```
 js.Browser.window.history.replaceState('init','init',js.Browser.location.pathname + "?init/" + data);
 ```
-and to retrieve data from the URL just do 
+and to retrieve data as a String from the Url.
 ```
 UrlState.data
 ```
