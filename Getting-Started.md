@@ -31,6 +31,6 @@ var button = App.createButton(0,0,"assets/to/image/or/svg");
  button.createEvents();
 ```
 ### InputText
-Custom TextField that can have a placeholder, mobile html5 support for suggested words and pulled up textfield to visible area where soft keyboard is not and turn off Resizing when it's focused.
+Custom TextField that can have a placeholder, mobile html5 support for suggested words and better soft keyboard pull up support.
 
  
