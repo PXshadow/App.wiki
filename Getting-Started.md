@@ -40,7 +40,7 @@ websocket Client with networking Serialization to turn Dynamic data into Strings
 Used to set certain Url end links to trigger State Changes on startup also grabs data is available. 
 Example:
 
-In main class before new App(); is called
+In main class before new App(); is called.
 ```
 App.urlArray = [new core.UrlState("init",Init)]);
 ```  
