@@ -33,4 +33,26 @@ var button = App.createButton(0,0,"assets/to/image/or/svg");
 ### InputText
 Custom TextField that can have a placeholder, mobile html5 support for suggested words and better soft keyboard pull up support.
 
+### Networking
+websocket Client with networking Serialization to turn Dynamic data into Strings and received data of a string back into Data. Also built in not allowed to send same message to server sent last time.
+
+## Url State
+Used to set certain Url end links to trigger State Changes on startup also grabs data is available. 
+Example:
+
+In main class before new App(); is called
+```
+App.urlArray = [new core.UrlState("init",Init)]);
+```  
+therefore if you did somthing like localhost:2000/?init it would take you to init. and to in RunTime set Url Example in Init state class New function:
+```
+js.Browser.window.history.replaceState('init','init',js.Browser.location.pathname + "?init/" + data);
+```
+and to retrieve data from the URL just do 
+```
+UrlState.data
+```
+
+
+
  
