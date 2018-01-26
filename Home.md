@@ -1,1 +1,1 @@
-Welcome to the App wiki!
+[Getting Started](https://github.com/PXshadow/App/wiki/Getting-Started)
