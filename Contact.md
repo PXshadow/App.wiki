@@ -3,6 +3,6 @@ Whoever is using this Library I would like to support you to my best ability fro
 
 ***
 * Discord PXshadow#9312
-* Twitter PXshadow_
+* Twitter [PXshadow_](https://twitter.com/PXshadow_)
 * Slack for OpenFL is PXshadow
-* Steam PXshadow
+* Steam [PXshadow](http://steamcommunity.com/id/PXshadow)
