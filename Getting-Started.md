@@ -20,15 +20,15 @@ a Custom Button class that is very fast to create memory safe button functions.
 Example:
 ```
 var button = App.createButton(0,0,"assets/to/image/or/svg");
- button.mouseDown = function(_)
+ button.Down = function(e:MouseEvent)
 {
   trace("pressed");
 }
- button.mouseUp = function(_)
+ button.Up = function(e:MouseEvent)
 {
   trace("not pressed");
 }
- button.createEvents();
+ addChild(button);
 ```
 ### InputText
 Custom TextField that can have a placeholder, mobile html5 support for suggested words and better soft keyboard pull up support.
